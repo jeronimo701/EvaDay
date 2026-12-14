@@ -1,0 +1,76 @@
+<resources>
+ <string name="app_name">День Евы</string>
+ <style name="DayTheme" parent="android:style/Theme.Material.NoActionBar">
+  <item name="android:windowBackground">#171225</item>
+  <item name="android:fontFamily">sans</item>
+  <item name="android:colorAccent">#d5b9ef</item>
+ </style>
+ <style name="DayLight" parent="android:style/Theme.Material.Light.NoActionBar">
+  <item name="android:windowBackground">#f6effc</item>
+  <item name="android:fontFamily">sans</item>
+  <item name="android:colorAccent">#68418b</item>
+ </style>
+ <style name="DayDialogEva" parent="android:style/Theme.Material.Dialog.Alert">
+  <item name="android:windowBackground">@drawable/day_dialog_eva</item>
+  <item name="android:colorBackground">#221932</item>
+  <item name="android:colorBackgroundFloating">#221932</item>
+  <item name="android:textColorPrimary">#F6EDFF</item>
+  <item name="android:textColorSecondary">#C8B8D8</item>
+  <item name="android:colorAccent">#D5B9EF</item>
+  <item name="android:colorControlNormal">#C8B8D8</item>
+  <item name="android:colorControlActivated">#D5B9EF</item>
+  <item name="android:colorControlHighlight">#35D5B9EF</item>
+  <item name="android:backgroundDimAmount">0.58</item>
+  <item name="android:datePickerStyle">@style/EvaDateEva</item>
+  <item name="android:timePickerStyle">@style/EvaTimeEva</item>
+ </style>
+ <style name="DayDialogDusk" parent="android:style/Theme.Material.Dialog.Alert">
+  <item name="android:windowBackground">@drawable/day_dialog_dusk</item>
+  <item name="android:colorBackground">#182233</item>
+  <item name="android:colorBackgroundFloating">#182233</item>
+  <item name="android:textColorPrimary">#EEF4FF</item>
+  <item name="android:textColorSecondary">#B5C6E0</item>
+  <item name="android:colorAccent">#A5CBFA</item>
+  <item name="android:colorControlNormal">#B5C6E0</item>
+  <item name="android:colorControlActivated">#A5CBFA</item>
+  <item name="android:colorControlHighlight">#35D5B9EF</item>
+  <item name="android:backgroundDimAmount">0.58</item>
+  <item name="android:datePickerStyle">@style/EvaDateDusk</item>
+  <item name="android:timePickerStyle">@style/EvaTimeDusk</item>
+ </style>
+ <style name="DayDialogLight" parent="android:style/Theme.Material.Light.Dialog.Alert">
+  <item name="android:windowBackground">@drawable/day_dialog_light</item>
+  <item name="android:colorBackground">#F2E8FA</item>
+  <item name="android:colorBackgroundFloating">#F2E8FA</item>
+  <item name="android:textColorPrimary">#281B35</item>
+  <item name="android:textColorSecondary">#564465</item>
+  <item name="android:colorAccent">#67458A</item>
+  <item name="android:colorControlNormal">#564465</item>
+  <item name="android:colorControlActivated">#67458A</item>
+  <item name="android:colorControlHighlight">#2267458A</item>
+  <item name="android:backgroundDimAmount">0.58</item>
+  <item name="android:datePickerStyle">@style/EvaDateLight</item>
+  <item name="android:timePickerStyle">@style/EvaTimeLight</item>
+ </style>
+ <style name="EvaDateEva" parent="android:style/Widget.Material.DatePicker">
+  <item name="android:headerBackground">@drawable/day_picker_eva</item>
+ </style>
+ <style name="EvaTimeEva" parent="android:style/Widget.Material.TimePicker">
+  <item name="android:headerBackground">@drawable/day_picker_eva</item>
+  <item name="android:numbersBackgroundColor">#302442</item>
+ </style>
+  <style name="EvaDateDusk" parent="android:style/Widget.Material.DatePicker">
+  <item name="android:headerBackground">@drawable/day_picker_dusk</item>
+ </style>
+ <style name="EvaTimeDusk" parent="android:style/Widget.Material.TimePicker">
+  <item name="android:headerBackground">@drawable/day_picker_dusk</item>
+  <item name="android:numbersBackgroundColor">#263852</item>
+ </style>
+  <style name="EvaDateLight" parent="android:style/Widget.Material.Light.DatePicker">
+  <item name="android:headerBackground">@drawable/day_picker_light</item>
+ </style>
+ <style name="EvaTimeLight" parent="android:style/Widget.Material.Light.TimePicker">
+  <item name="android:headerBackground">@drawable/day_picker_light</item>
+  <item name="android:numbersBackgroundColor">#E9DBF4</item>
+ </style>
+ </resources>

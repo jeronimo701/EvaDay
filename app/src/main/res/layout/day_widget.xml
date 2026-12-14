@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:background="@drawable/widget_dark" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="12dp">
+  <TextView android:id="@+id/widget_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:text="✦  Что дальше?" android:textSize="12sp" android:textColor="#D5B9EF"/>
+  <LinearLayout android:id="@+id/widget_event_box" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical" android:paddingTop="3dp">
+   <TextView android:id="@+id/widget_event" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Календарь" android:textSize="14sp" android:singleLine="true" android:ellipsize="end" android:textStyle="bold" android:textColor="#F6EDFF"/>
+   <TextView android:id="@+id/widget_event_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Открыть календарь" android:textSize="12sp" android:singleLine="true" android:ellipsize="end" android:textColor="#C8B8D8"/>
+  </LinearLayout>
+  <LinearLayout android:id="@+id/widget_alarm_box" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical" android:paddingTop="3dp">
+   <TextView android:id="@+id/widget_alarm" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Будильник" android:textSize="14sp" android:singleLine="true" android:ellipsize="end" android:textStyle="bold" android:textColor="#F6EDFF"/>
+   <TextView android:id="@+id/widget_alarm_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Не запланирован" android:textSize="12sp" android:singleLine="true" android:ellipsize="end" android:textColor="#C8B8D8"/>
+  </LinearLayout>
+</LinearLayout>

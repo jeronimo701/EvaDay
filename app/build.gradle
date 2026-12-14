@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'ru.nanospora.evaday'
+ compileSdk 35
+ defaultConfig {
+  applicationId 'ru.nanospora.evaday'
+  minSdk 26
+  targetSdk 35
+  versionCode 13
+  versionName '0.1.12'
+  resValue 'string', 'version_name', versionName
+ }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
