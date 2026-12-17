@@ -1,10 +1,22 @@
+![День Евы](docs/banner.svg)
+
 # День Евы
+
+[**Скачать последнюю версию**](https://github.com/jeronimo701/EvaDay/releases/latest) · [Все выпуски](https://github.com/jeronimo701/EvaDay/releases)
+
+[![Добавить в Obtainium](docs/add-to-obtainium.svg)](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fadd%2Fhttps%3A%2F%2Fgithub.com%2Fjeronimo701%2FEvaDay)
+
+Для автоматических обновлений установите [Obtainium](https://github.com/ImranR98/Obtainium/releases/latest), затем нажмите кнопку выше и подтвердите добавление приложения.
 
 Календарь, будильники и таймер для Android 8.0 и новее. Личные события, места и параметры хранятся на устройстве. Для карт и загрузки новых календарей нужна сеть.
 
 **Версия 0.1.12 — тестовая сборка.** Публикуется исходный APK, уже переданный на проверку, с включённой отладкой и прежней тестовой подписью. Он не пересобирается и не переподписывается для GitHub.
 
-[Скачать APK](https://github.com/jeronimo701/EvaDay/releases/download/v0.1.12/EvaDay-0.1.12-test.apk) · [Описание выпуска](https://github.com/jeronimo701/EvaDay/releases/tag/v0.1.12) · [Все выпуски](https://github.com/jeronimo701/EvaDay/releases)
+## Скриншот
+
+<img src="docs/screenshots/zone.png" width="300" alt="День Евы: выбор места и радиуса на карте">
+
+Реальный кадр 0.1.12 на QA-эмуляторе Android 15, с демонстрационными координатами.
 
 ## Что умеет
 
